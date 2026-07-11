@@ -1,306 +1,351 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta name="theme-color" content="black">
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Portofolio</title>
+    <meta name="theme-color" content="#070a13">
+    <title>Bryant | Web Developer Portfolio</title>
+    
+    <!-- Bootstrap 5 & FontAwesome -->
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
-    <link rel="stylesheet" href="css/style.css">
-    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
-
     
-
+    <!-- AOS (Animate on Scroll) -->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
+
+    <!-- Header & Navigation -->
     <header>
-    <nav class="navbar navbar-expand-lg navbar-dark bg-dark fixed-top">
-        <div class="container">
-            <a class="navbar-brand" href="#">My Page</a>
-            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu">
-<span class="navbar-toggler-icon"></span>
-</button>
-<div class="collapse navbar-collapse" id="menu">
-<ul class="navbar-nav ms-auto position-relative" id ="nav">
-<!--navbar-->
-
-<li class="nav-item"><a class="nav-link" href="#home">Home</a></li>
-<li class="nav-item"><a class="nav-link" href="#about">About</a></li>
-<li class="nav-item"><a class="nav-link" href="#projects">Projects</a></li>
-<li class="nav-item"><a class="nav-link" href="#skills">Skills</a></li>
-<li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
-
-<div id="marker" class="marker"></div>
-</ul>
-</div>
-</div>
-</nav>
-    </header>
-    <!--home-->
-    <section id="home" class="home container mt-5 pt-5">
-        <div class="row align-items-center">
-        <div class="col-md-6" data-aos="fade-right">
-            <h1>Hi, I'M <span class="name">Bryant</span></h1>
-            <p>I'm a web developer with a passion for creating beautiful and functional websites. I have experience in HTML, CSS, JavaScript, and various web development frameworks. I enjoy working on both front-end and back-end development projects, and I'm always eager to learn new technologies and improve my skills.</p>
-        </div>
-            <div class="col-md-6 text-center" data-aos="fade-left">
-        <img src="img/project1/WhatsApp Image 2026-03-11 at 20.00.34.jpeg"
-         class="img-fluid rounded-circle" width="250">
-        </div>
-        </div>  
-    </section>
-    <!--about-->
-    <section id="about" class="about" data-aos="fade-up">
-        <div class="container">
-            <div class="row align-items-center">
-                <div class="col-md-6">
-            <h2>About Me</h2>
-            <p>I am a dedicated and enthusiastic web developer with a strong background in creating responsive and user-friendly websites. I have a keen eye for design and a passion for coding, which allows me to bring creative ideas to life. I am always eager to learn new technologies and stay up-to-date with the latest trends in web development.</p>
+        <nav class="navbar navbar-expand-lg navbar-dark fixed-top">
+            <div class="container">
+                <a class="navbar-brand" href="#home">Bryant.dev</a>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu" aria-controls="menu" aria-expanded="false" aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse" id="menu">
+                    <ul class="navbar-nav ms-auto position-relative" id="nav">
+                        <li class="nav-item">
+                            <a class="nav-link active" href="#home">Home</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="#about">About</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="#projects">Projects</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="#skills">Skills</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="#contact">Contact</a>
+                        </li>
+                        <!-- Sliding Navigation Marker -->
+                        <div id="marker" class="marker"></div>
+                    </ul>
                 </div>
-                <div class="col-md-6 text-center">
-        <img src="img/project1/WhatsApp Image 2026-03-11 at 19.48.38.jpeg" class="img-fluid shadow">
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <!-- Home / Hero Section -->
+        <section id="home" class="home">
+            <div class="container">
+                <div class="row align-items-center g-5">
+                    <div class="col-lg-7 text-center text-lg-start" data-aos="fade-right">
+                        <h1 class="display-4 fw-bold mb-3">Hi, I'm <span class="name">Bryant</span></h1>
+                        <p class="lead text-muted mb-4">I'm a passionate web developer dedicated to building beautiful, performant, and user-centric websites. Specializing in frontend and backend technologies, I turn concepts into clean, functional code.</p>
+                        <div class="d-flex gap-3 justify-content-center justify-content-lg-start">
+                            <a href="#projects" class="btn btn-primary btn-lg px-4 rounded-pill">View Work</a>
+                            <a href="#contact" class="btn btn-outline-light btn-lg px-4 rounded-pill">Contact Me</a>
+                        </div>
+                    </div>
+                    <div class="col-lg-5 text-center" data-aos="fade-left">
+                        <div class="home-img-wrapper">
+                            <img src="img/project1/WhatsApp Image 2026-03-11 at 20.00.34.jpeg" 
+                                 class="img-fluid rounded-circle" 
+                                 alt="Bryant Profile" 
+                                 width="300"
+                                 height="300"
+                                 onerror="this.onerror=null; this.src='https://images.unsplash.com/photo-1539571696357-5a69c17a67c6?auto=format&fit=crop&w=400&h=400&q=80';">
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section id="about" class="about">
+            <div class="container">
+                <div class="row align-items-center g-5 flex-column-reverse flex-lg-row">
+                    <div class="col-lg-5 text-center" data-aos="fade-right">
+                        <div class="about-img-wrapper">
+                            <img src="img/project1/WhatsApp Image 2026-03-11 at 20.00.34.jpeg" 
+                                 class="img-fluid shadow-lg" 
+                                 alt="About Bryant"
+                                 width="350"
+                                 onerror="this.onerror=null; this.src='https://images.unsplash.com/photo-1517694712202-14dd9538aa97?auto=format&fit=crop&w=600&q=80';">
+                        </div>
+                    </div>
+                    <div class="col-lg-7" data-aos="fade-left">
+                        <h2 class="h1 fw-bold mb-4">About Me</h2>
+                        <p class="text-muted mb-3">I am a dedicated and enthusiastic web developer with a solid foundation in building responsive, user-friendly websites. With a keen eye for modern UI design principles and a systematic coding process, I translate creative ideas into real-world applications.</p>
+                        <p class="text-muted mb-4">I continuously study the latest industry standard methodologies and libraries, ensuring the code I write is maintainable, scalable, and optimized for maximum speed and performance.</p>
+                        <div class="row g-3 text-start">
+                            <div class="col-sm-6">
+                                <h5 class="fw-semibold"><i class="fa-solid fa-code text-primary me-2"></i> Frontend Design</h5>
+                                <p class="text-muted small">Crafting interfaces with Bootstrap, HTML, CSS, and modern JavaScript frameworks.</p>
+                            </div>
+                            <div class="col-sm-6">
+                                <h5 class="fw-semibold"><i class="fa-solid fa-server text-primary me-2"></i> Backend logic</h5>
+                                <p class="text-muted small">Developing robust servers and APIs using PHP, Laravel, and databases like MySQL.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Projects Section -->
+        <section id="projects" class="projects">
+            <div class="container">
+                <h2 class="h1 fw-bold text-center mb-2" data-aos="fade-up">Projects</h2>
+                <p class="text-muted text-center mb-5" data-aos="fade-up" data-aos-delay="100">A curation of some key web applications and designs I've worked on.</p>
+                
+                <div class="row g-4">
+                    <!-- Project 1 -->
+                    <div class="col-md-4" data-aos="zoom-in" data-aos-delay="100"> 
+                        <div class="card h-100 shadow" data-bs-toggle="modal" data-bs-target="#project1Modal">
+                            <img src="img/project1/WhatsApp Image 2026-03-11 at 18.48.39.jpeg" 
+                                 class="card-img-top" 
+                                 alt="Responsive E-commerce Website"
+                                 onerror="this.onerror=null; this.src='https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&w=600&q=80';">
+                            <div class="card-body text-center p-4">
+                                <h5 class="card-title">Project 1</h5>
+                                <p class="card-text">A responsive e-commerce website with advanced UX and modern cart systems.</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Project 2 -->
+                    <div class="col-md-4" data-aos="zoom-in" data-aos-delay="200">
+                        <div class="card h-100 shadow" data-bs-toggle="modal" data-bs-target="#project2Modal">
+                            <img src="img/project1/WhatsApp Image 2026-03-11 at 19.00.16.jpeg" 
+                                 class="card-img-top" 
+                                 alt="Design Web Office"
+                                 onerror="this.onerror=null; this.src='https://images.unsplash.com/photo-1497215728101-856f4ea42174?auto=format&fit=crop&w=600&q=80';">
+                            <div class="card-body text-center p-4">
+                                <h5 class="card-title">Project 2</h5>
+                                <p class="card-text">Modern design for a corporate office landing page and workspace admin dashboard.</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Project 3 -->
+                    <div class="col-md-4" data-aos="zoom-in" data-aos-delay="300">
+                        <div class="card h-100 shadow" data-bs-toggle="modal" data-bs-target="#project3Modal">
+                            <img src="img/project1/image.png" 
+                                 class="card-img-top" 
+                                 alt="SEKECAM Dashboard"
+                                 onerror="this.onerror=null; this.src='https://images.unsplash.com/photo-1522202176988-66273c2fd55f?auto=format&fit=crop&w=600&q=80';">
+                            <div class="card-body text-center p-4">
+                                <h5 class="card-title">SEKECAM</h5>
+                                <p class="card-text">A web-based public complaint system designed to report community issues and track resolutions.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Project Modals -->
+        <!-- Project 1 Modal -->
+        <div class="modal fade" id="project1Modal" tabindex="-1" aria-hidden="true">
+            <div class="modal-dialog modal-lg modal-dialog-centered">
+                <div class="modal-content">
+                    <div class="modal-header">
+                        <h5 class="modal-title">Project 1 - Responsive E-commerce Website</h5>
+                        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                    </div>
+                    <div class="modal-body p-4">
+                        <img src="img/project1/WhatsApp Image 2026-03-11 at 18.48.39.jpeg" 
+                             class="img-fluid mb-4 w-100" 
+                             alt="Responsive E-commerce Detail"
+                             onerror="this.onerror=null; this.src='https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&w=600&q=80';">
+                        <p class="mb-4">This is a full-featured e-commerce front-end layout featuring responsive grids, fluid filtering animations, and interactive modals. Styled to align with modern commercial guidelines.</p>
+                        <div class="d-flex gap-2">
+                            <a href="#" class="btn btn-primary px-4 rounded-pill">View Project</a>
+                            <a href="#" class="btn btn-outline-light px-4 rounded-pill">Source Code</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
         </div>
-    </div>
-    </div>
-    </section>
-    <!--project-->
-    <section id="projects" class="projects py-5">
-<div class="container">
-<h2 class="text-center mb-5">Projects</h2>
 
-<div class="row g-4">
-
-<div class="col-md-4" data-aos="zoom-in"> 
-<div class="card shadow h-100" data-bs-toggle="modal" data-bs-target="#project1Modal">
-
-<img src="img/project1/WhatsApp Image 2026-03-11 at 18.48.39.jpeg" class="card-img-top" alt="Project1">
-
-<div class="card-body text-center">
-<h5 class="card-title">Project 1</h5>
-<p class="card-text">A responsive e-commerce website</p>
-</div>
-</div>
-</div>
-
-
-    <div class="col-md-4" data-aos="zoom-in">
-<div class="card shadow h-100" data-bs-toggle="modal" data-bs-target="#project2Modal">
-
-<img src="img/project1/WhatsApp Image 2026-03-11 at 19.00.16.jpeg" class="card-img-top" alt="Project2">
-
-<div class="card-body text-center">
-<h5 class="card-title">Project 2</h5>
-<p class="card-text">Design web office</p>
-</div>
-
-</div>
-</div>
-
-    <div class="col-md-4" data-aos="zoom-in">
-<div class="card shadow h-100" data-bs-toggle="modal" data-bs-target="#project3Modal">
-<img src="img/project1/WhatsApp Image 2026-03-11 at 19.01.19.jpeg" class="card-img-top" alt="Project3">
-
-<div class="card-body text-center">
-<h5 class="card-title">Project 3</h5>
-<p class="card-text">Design web e-commerce</p>
-</div>
-    </div>
-</div>
-</div>
-
-</div>
-</section>
-<div class="modal fade" id="project1Modal" tabindex="-1">
-<div class="modal-dialog modal-lg">
-<div class="modal-content">
-<div class="modal-header">
-<h5 class="modal-title">Project 1 - Responsive E-commerce Website</h5>
-<button type="button" class="btn-close" data-bs-dismiss="modal"></button>
-</div>
-<div class="modal-body">
-<img src="img/project1/WhatsApp Image 2026-03-11 at 18.48.39.jpeg" class="img-fluid mb-3">
-<p class ="text-dark">A responsive e-commerce website with a clean and modern design.</p>
-
-<a href="#" class="btn btn-primary">View Project</a>
-<a href="#" class="btn btn-dark">Source code</a>
-
-</div>
-</div>
-</div>
-</div>
-
-
-<div class="modal fade" id="project2Modal" tabindex="-1">
-    <div class="modal-dialog modal-lg">
-        <div class="modal-content">
-            <div class="modal-header">
-                <h5 class="modal-title">Project 2 - Design Web Office</h5>
-                <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
-            </div>
-            <div class="modal-body">
-                <img src="img/project1/WhatsApp Image 2026-03-11 at 19.00.16.jpeg" class="img-fluid mb-3">
-                <p class ="text-dark">A modern and professional web design for an office website.</p>
-
-                <a href="#" class="btn btn-primary">View Project</a>
-                <a href="#" class="btn btn-dark">Source code</a>
+        <!-- Project 2 Modal -->
+        <div class="modal fade" id="project2Modal" tabindex="-1" aria-hidden="true">
+            <div class="modal-dialog modal-lg modal-dialog-centered">
+                <div class="modal-content">
+                    <div class="modal-header">
+                        <h5 class="modal-title">Project 2 - Design Web Office</h5>
+                        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                    </div>
+                    <div class="modal-body p-4">
+                        <img src="img/project1/WhatsApp Image 2026-03-11 at 19.00.16.jpeg" 
+                             class="img-fluid mb-4 w-100" 
+                             alt="Design Web Office Detail"
+                             onerror="this.onerror=null; this.src='https://images.unsplash.com/photo-1497215728101-856f4ea42174?auto=format&fit=crop&w=600&q=80';">
+                        <p class="mb-4">A landing page design for co-working spaces and office administration services. Emphasizes clean UI architecture, high-contrast text layout, and sleek component organization.</p>
+                        <div class="d-flex gap-2">
+                            <a href="#" class="btn btn-primary px-4 rounded-pill">View Project</a>
+                            <a href="#" class="btn btn-outline-light px-4 rounded-pill">Source Code</a>
+                        </div>
+                    </div>
+                </div>
             </div>
         </div>
-    </div>
-</div>
 
-<div class="modal fade" id="project3Modal" tabindex="-1">
-    <div class="modal-dialog modal-lg">
-        <div class="modal-content">
-            <div class="modal-header">
-                <h5 class="modal-title">Project 3 - Design Web E-commerce</h5>
-                <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
-            </div>
-            <div class="modal-body">
-                <img src="img/project1/WhatsApp Image 2026-03-11 at 19.01.19.jpeg" class="img-fluid mb-3">
-                <p class ="text-dark">A stylish and user-friendly web design for an e-commerce website.</p>
-
-                <a href="#" class="btn btn-primary">View Project</a>
-                <a href="#" class="btn btn-dark">Source code</a>
+        <!-- Project 3 Modal -->
+        <div class="modal fade" id="project3Modal" tabindex="-1" aria-hidden="true">
+            <div class="modal-dialog modal-lg modal-dialog-centered">
+                <div class="modal-content">
+                    <div class="modal-header">
+                        <h5 class="modal-title">Project 3 - SEKECAM (Public Complaint System)</h5>
+                        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                    </div>
+                    <div class="modal-body p-4">
+                        <img src="img/project1/image.png" 
+                             class="img-fluid mb-4 w-100" 
+                             alt="SEKECAM Dashboard Detail"
+                             onerror="this.onerror=null; this.src='https://images.unsplash.com/photo-1522202176988-66273c2fd55f?auto=format&fit=crop&w=600&q=80';">
+                        <p class="mb-4">SEKECAM is a digital reporting platform that bridges citizens and local authorities. It allows the community to submit complaints regarding public infrastructure, safety, and services, enabling real-time review and transparent resolution tracking.</p>
+                        <div class="d-flex gap-2">
+                            <a href="#" class="btn btn-primary px-4 rounded-pill">View Project</a>
+                            <a href="#" class="btn btn-outline-light px-4 rounded-pill">Source Code</a>
+                        </div>
+                    </div>
+                </div>
             </div>
         </div>
-    </div>
-</div>
-<!--skills-->
-    <section id="skills" class="skills py-5">
-<div class="container">
 
-<h2 class="text-center mb-5">Skills</h2>
+        <!-- Skills Section -->
+        <section id="skills" class="skills">
+            <div class="container">
+                <h2 class="h1 fw-bold text-center mb-2" data-aos="fade-up">Skills</h2>
+                <p class="text-muted text-center mb-5" data-aos="fade-up" data-aos-delay="100">The technical tools, stacks, and languages I use to bring websites to life.</p>
+                
+                <div class="row text-center g-4">
+                    <!-- JS -->
+                    <div class="col-6 col-md-4" data-aos="flip-left" data-aos-delay="100">
+                        <div class="card h-100 shadow p-4">
+                            <i class="fa-brands fa-js fa-3x mb-3" style="color:#F7DF1E;"></i>
+                            <h5 class="fw-semibold">JavaScript</h5>
+                            <p class="mb-0 text-muted small d-none d-sm-block">Interactive front-end state manipulation.</p>
+                        </div>
+                    </div>
+                    <!-- PHP -->
+                    <div class="col-6 col-md-4" data-aos="flip-left" data-aos-delay="200">
+                        <div class="card h-100 shadow p-4">
+                            <i class="fa-brands fa-php fa-3x mb-3" style="color:#777BB4;"></i>
+                            <h5 class="fw-semibold">PHP</h5>
+                            <p class="mb-0 text-muted small d-none d-sm-block">Dynamic server-side scripting.</p>
+                        </div>
+                    </div>
+                    <!-- Laravel -->
+                    <div class="col-6 col-md-4" data-aos="flip-left" data-aos-delay="300">
+                        <div class="card h-100 shadow p-4">
+                            <i class="fa-brands fa-laravel fa-3x mb-3" style="color:#FF2D20;"></i>
+                            <h5 class="fw-semibold">Laravel</h5>
+                            <p class="mb-0 text-muted small d-none d-sm-block">MVC design patterns and REST APIs.</p>
+                        </div>
+                    </div>
+                    <!-- Python -->
+                    <div class="col-6 col-md-4" data-aos="flip-left" data-aos-delay="400">
+                        <div class="card h-100 shadow p-4">
+                            <i class="fa-brands fa-python fa-3x mb-3" style="color:#3776AB;"></i>
+                            <h5 class="fw-semibold">Python</h5>
+                            <p class="mb-0 text-muted small d-none d-sm-block">Data analysis and clean scripting logic.</p>
+                        </div>
+                    </div>
+                    <!-- MySQL -->
+                    <div class="col-6 col-md-4" data-aos="flip-left" data-aos-delay="500">
+                        <div class="card h-100 shadow p-4">
+                            <i class="fa-solid fa-database fa-3x mb-3" style="color:#00758F;"></i>
+                            <h5 class="fw-semibold">MySQL</h5>
+                            <p class="mb-0 text-muted small d-none d-sm-block">Relational database design and query safety.</p>
+                        </div>
+                    </div>
+                    <!-- Figma -->
+                    <div class="col-6 col-md-4" data-aos="flip-left" data-aos-delay="600">
+                        <div class="card h-100 shadow p-4">
+                            <i class="fa-brands fa-figma fa-3x mb-3" style="color:#A259FF;"></i>
+                            <h5 class="fw-semibold">Figma</h5>
+                            <p class="mb-0 text-muted small d-none d-sm-block">User interface layouts and interactive prototypes.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
 
-<div class="row text-center g-4">
-<div class="col-md-4" data-aos="flip-left">
-<div class="card shadow h-100 p-3">
-<i class="fa-brands fa-html5 fa-3x" style="color:#E34F26;"></i>
-<h5 class="mt-3">HTML</h5>
-<p>Proficient in creating structured and semantic web pages.</p>
-</div>
-</div>
-<div class="col-md-4" data-aos="flip-left">
-<div class="card shadow h-100 p-3">
-<i class="fa-brands fa-css3-alt fa-3x" style="color:#1572b6;"></i>
-<h5 class="mt-3">CSS</h5>
-<p>Experienced in styling websites with CSS3.</p>
-</div>
-</div>
+        <!-- Contact Section -->
+        <section id="contact" class="contact">
+            <div class="container text-center" data-aos="fade-up">
+                <h2 class="h1 fw-bold mb-4">Contact Me</h2>
+                <p class="text-muted mx-auto mb-5" style="max-width: 600px;">
+                    Have an interesting project, job opportunity, or just want to chat? Reach out to me through any of the channels below and I'll get back to you!
+                </p>
+                <div class="row justify-content-center g-3">
+                    <div class="col-sm-6 col-md-3">
+                        <a href="mailto:bryantdiwasanta2020@gmail.com" class="btn btn-outline-danger w-100 py-3">
+                            <i class="fa-solid fa-envelope me-2"></i> Email
+                        </a>
+                    </div>
+                    <div class="col-sm-6 col-md-3">
+                        <a href="https://wa.me/6285770522217" class="btn btn-outline-success w-100 py-3" target="_blank" rel="noopener noreferrer">
+                            <i class="fa-brands fa-whatsapp me-2"></i> WhatsApp
+                        </a>
+                    </div>
+                    <div class="col-sm-6 col-md-3">
+                        <a href="https://github.com/bryantdiwasanta2020-cell" class="btn btn-outline-light w-100 py-3" target="_blank" rel="noopener noreferrer">
+                            <i class="fa-brands fa-github me-2"></i> Github
+                        </a>
+                    </div>
+                    <div class="col-sm-6 col-md-3">
+                        <a href="#" class="btn btn-outline-primary w-100 py-3">
+                            <i class="fa-brands fa-linkedin me-2"></i> LinkedIn
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
 
-<div class="col-md-4" data-aos="flip-left">
-<div class="card shadow h-100 p-3">
-<i class="fa-brands fa-js fa-3x" style="color:#F7DF1E;"></i>
-<h5 class="mt-3">JavaScript</h5>
-<p>Skilled in adding interactivity to websites.</p>
-</div>
-</div>
-<div class="col-md-4" data-aos="flip-left">
-<div class="card shadow h-100 p-3">
-    <i class="fa-brands fa-bootstrap fa-3x" style="color:#7952B3;"></i>
-    <h5 class="mt-3">Bootstrap</h5>
-    <p>Proficient in using Bootstrap for responsive design.</p>
-</div>
-</div>
-<div class="col-md-4" data-aos="flip-left">
-    <div class="card shadow h-100 p-3">
-        <i class="fa-brands fa-php fa-3x" style="color:#777BB4;"></i>
-        <h5 class="mt-3">PHP</h5>
-        <p>Experienced in server-side scripting with PHP.</p>
-    </div>
-</div>
-
-<div class="col-md-4" data-aos="flip-left">
-    <div class="card shadow h-100 p-3">
-        <i class="fa-brands fa-laravel fa-3x" style="color:#FF2D20;"></i>
-        <h5 class="mt-3">Laravel</h5>
-        <p>Proficient in building web applications with Laravel.</p>
-    </div>
-</div>
-<div class="col-md-4" data-aos="flip-left">
-<div class="card shadow h-100 p-3">
-<i class="fa-brands fa-python fa-3x" style="color:#3776AB;"></i>
-<h5 class="mt-3">Python</h5>
-<p>Knowledgeable in Python for backend development.</p>
-</div>
-</div>
-
-<div class="col-md-4" data-aos="flip-left">
-<div class="card shadow h-100 p-3">
-<i class="fa-solid fa-database fa-3x" style="color:#00758F;"></i>
-<h5 class="mt-3">MySQL</h5>
-<p>Experienced in database management.</p>
-</div>
-</div>
-
-<div class="col-md-4" data-aos="flip-left">
-<div class="card shadow h-100 p-3">
-<i class="fa-brands fa-figma fa-3x" style="color:#A259FF;"></i>
-<h5 class="mt-3">Figma</h5>
-<p>Proficient in UI/UX design and prototyping.</p>
-    </div>
-</div>
-</div>
-</div> 
-</section>
-<!--contact-->
-    <section id="contact" class="contact py-5" data-aos="fade-up">
-<div class="container">
-    
-
-<h2 class="text-center mb-4">Contact Me</h2>
-
-<p class="text-center mb-5">
-If you have any questions or would like to work together, feel free to contact me.
-</p>
-
-<div class="row justify-content-center text-center g-4">
-
-<div class="col-md-3">
-<a href="mailto:bryantdiwasanta2020@gmail.com" class="btn btn-outline-danger w-100">
-<i class="fa-solid fa-envelope"></i> Email
-</a>
-</div>
-
-<div class="col-md-3">
-<a href="https://wa.me/6285770522217" class="btn btn-outline-success w-100">
-<i class="fa-brands fa-whatsapp"></i> WhatsApp
-</a>
-</div>
-
-<div class="col-md-3">
-<a href="#" class="btn btn-outline-dark w-100">
-<i class="fa-brands fa-github"></i> Github
-</a>
-</div>
-
-<div class="col-md-3">
-<a href="#" class="btn btn-outline-primary w-100">
-<i class="fa-brands fa-linkedin"></i> LinkedIn
-</a>
-</div>
-
-</div>
-</div>
-</section>
-<!--footer-->
-    <footer class="bg-dark text-white text-center py-3">
-        <p>&copy; 2026 Bryant. All rights reserved.</p>
-        <div class="social">
-            <a href="#">Instagram</a>
-            <a href="#">LinkedIn</a>
-            <a href="#">Github</a>
+    <!-- Footer -->
+    <footer class="text-white text-center py-4 bg-dark">
+        <div class="container">
+            <p class="mb-3 text-muted">&copy; 2026 Bryant. All rights reserved.</p>
+            <div class="social mb-0">
+                <a href="https://www.instagram.com/brynt.356" aria-label="Instagram" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-instagram"></i></a>
+                <a href="#" aria-label="LinkedIn"><i class="fa-brands fa-linkedin"></i></a>
+                <a href="https://github.com/bryantdiwasanta2020-cell" aria-label="Github" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-github"></i></a>
+            </div>
         </div>
     </footer>
-    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
-    <script src="js/script.js"></script>
-    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
 
-<script>
-AOS.init({
-duration:1000,
-once:true
-});
-</script>
-</body>    
+    <!-- Bootstrap Bundle and custom JS scripts -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="js/script.js"></script>
+    <script>
+        AOS.init({
+            duration: 800,
+            once: true,
+            offset: 100
+        });
+    </script>
+</body>
 </html>
